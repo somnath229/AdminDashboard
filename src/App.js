@@ -1,11 +1,9 @@
 import "./App.css";
-import Main from "./components/Main";
-import Navbar from "./components/Navbar";
+import Main from "./AdminComponents/MainAdmin";
 
 function App() {
   return (
     <div className="App">
-      <Navbar/>
       <Main />
     </div>
   );
